@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T22:30:05Z",
-  "generated_day": "2026-12-16",
-  "source_rows": 2179,
+  "generated_at": "2026-12-17T22:30:05Z",
+  "generated_day": "2026-12-17",
+  "source_rows": 2199,
   "anonymised": true,
   "counted_since": {
     "year": 2026,
@@ -9,25 +9,25 @@
   },
   "period": {
     "from": "2026-07-27",
-    "to": "2026-12-16"
+    "to": "2026-12-18"
   },
   "totals": {
-    "points": 25708,
-    "tasks": 2179,
-    "paid_tasks": 2141,
+    "points": 25869,
+    "tasks": 2199,
+    "paid_tasks": 2161,
     "people": 7,
     "weeks": 21,
-    "avg_week": 1224.2
+    "avg_week": 1231.9
   },
   "people": [
     {
       "alias": "AI Support",
-      "points": 7251,
-      "tasks": 496,
-      "paid_tasks": 480,
+      "points": 7286,
+      "tasks": 501,
+      "paid_tasks": 485,
       "sources": {
-        "LEO": 2271,
-        "OPS": 4980
+        "LEO": 2301,
+        "OPS": 4985
       },
       "by_week": {
         "2026-31": 260,
@@ -49,10 +49,10 @@
         "2026-48": 280,
         "2026-49": 496,
         "2026-50": 155,
-        "2026-51": 60
+        "2026-51": 95
       },
       "weeks_active": 20,
-      "avg_per_week": 362.6,
+      "avg_per_week": 364.3,
       "best_week": {
         "label": "42",
         "points": 815
@@ -60,12 +60,12 @@
     },
     {
       "alias": "SPA Support",
-      "points": 4864,
-      "tasks": 519,
-      "paid_tasks": 513,
+      "points": 4929,
+      "tasks": 529,
+      "paid_tasks": 523,
       "sources": {
-        "LEO": 2459,
-        "OPS": 2405
+        "LEO": 2474,
+        "OPS": 2455
       },
       "by_week": {
         "2026-31": 160,
@@ -88,10 +88,10 @@
         "2026-48": 320,
         "2026-49": 326,
         "2026-50": 175,
-        "2026-51": 55
+        "2026-51": 120
       },
       "weeks_active": 21,
-      "avg_per_week": 231.6,
+      "avg_per_week": 234.7,
       "best_week": {
         "label": "47",
         "points": 368
@@ -99,12 +99,12 @@
     },
     {
       "alias": "Assistant",
-      "points": 4602,
-      "tasks": 362,
-      "paid_tasks": 351,
+      "points": 4648,
+      "tasks": 364,
+      "paid_tasks": 353,
       "sources": {
         "LEO": 1918,
-        "OPS": 2684
+        "OPS": 2730
       },
       "by_week": {
         "2026-31": 90,
@@ -127,10 +127,10 @@
         "2026-48": 266,
         "2026-49": 291,
         "2026-50": 293,
-        "2026-51": 93
+        "2026-51": 139
       },
       "weeks_active": 21,
-      "avg_per_week": 219.1,
+      "avg_per_week": 221.3,
       "best_week": {
         "label": "46",
         "points": 390
@@ -176,11 +176,11 @@
     },
     {
       "alias": "TU Support",
-      "points": 4119,
-      "tasks": 439,
-      "paid_tasks": 438,
+      "points": 4134,
+      "tasks": 442,
+      "paid_tasks": 441,
       "sources": {
-        "LEO": 3019,
+        "LEO": 3034,
         "OPS": 1100
       },
       "by_week": {
@@ -203,10 +203,10 @@
         "2026-48": 367,
         "2026-49": 350,
         "2026-50": 131,
-        "2026-51": 10
+        "2026-51": 25
       },
       "weeks_active": 20,
-      "avg_per_week": 205.9,
+      "avg_per_week": 206.7,
       "best_week": {
         "label": "48",
         "points": 367
@@ -548,25 +548,25 @@
     {
       "year": 2026,
       "week": 51,
-      "points": 278,
-      "tasks": 31,
+      "points": 439,
+      "tasks": 51,
       "by_alias": {
-        "AI Support": 60,
-        "Assistant": 93,
-        "SPA Support": 55,
-        "TU Support": 10,
+        "AI Support": 95,
+        "Assistant": 139,
+        "SPA Support": 120,
+        "TU Support": 25,
         "Konsultant": 60
       }
     }
   ],
   "sources": {
     "LEO": {
-      "points": 12874,
-      "tasks": 1262
+      "points": 12934,
+      "tasks": 1271
     },
     "OPS": {
-      "points": 12834,
-      "tasks": 917
+      "points": 12935,
+      "tasks": 928
     }
   },
   "points_scale": {
@@ -575,20 +575,20 @@
     "2": 1,
     "3": 65,
     "4": 6,
-    "5": 881,
+    "5": 894,
     "7": 1,
     "8": 4,
     "9": 1,
-    "10": 528,
+    "10": 533,
     "11": 3,
     "15": 19,
-    "16": 1,
+    "16": 2,
     "18": 1,
     "19": 1,
     "20": 341,
     "21": 1,
     "25": 1,
-    "30": 267,
+    "30": 268,
     "35": 1,
     "37": 1,
     "43": 1,
