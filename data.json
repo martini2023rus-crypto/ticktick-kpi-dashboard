@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T22:30:08Z",
-  "generated_day": "2026-12-23",
-  "source_rows": 2325,
+  "generated_at": "2026-12-24T22:30:10Z",
+  "generated_day": "2026-12-24",
+  "source_rows": 2338,
   "anonymised": true,
   "counted_since": {
     "year": 2026,
@@ -9,15 +9,15 @@
   },
   "period": {
     "from": "2026-07-27",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
   },
   "totals": {
-    "points": 27684,
-    "tasks": 2325,
-    "paid_tasks": 2284,
+    "points": 27811,
+    "tasks": 2338,
+    "paid_tasks": 2297,
     "people": 7,
     "weeks": 22,
-    "avg_week": 1258.4
+    "avg_week": 1264.1
   },
   "people": [
     {
@@ -60,12 +60,12 @@
     },
     {
       "alias": "SPA Support",
-      "points": 5357,
-      "tasks": 574,
-      "paid_tasks": 567,
+      "points": 5372,
+      "tasks": 577,
+      "paid_tasks": 570,
       "sources": {
-        "LEO": 2632,
-        "OPS": 2725
+        "LEO": 2637,
+        "OPS": 2735
       },
       "by_week": {
         "2026-31": 160,
@@ -89,10 +89,10 @@
         "2026-49": 326,
         "2026-50": 225,
         "2026-51": 308,
-        "2026-52": 190
+        "2026-52": 205
       },
       "weeks_active": 22,
-      "avg_per_week": 243.5,
+      "avg_per_week": 244.2,
       "best_week": {
         "label": "47",
         "points": 368
@@ -100,12 +100,12 @@
     },
     {
       "alias": "Assistant",
-      "points": 4876,
-      "tasks": 378,
-      "paid_tasks": 367,
+      "points": 4918,
+      "tasks": 380,
+      "paid_tasks": 369,
       "sources": {
         "LEO": 1946,
-        "OPS": 2930
+        "OPS": 2972
       },
       "by_week": {
         "2026-31": 90,
@@ -129,10 +129,10 @@
         "2026-49": 291,
         "2026-50": 293,
         "2026-51": 256,
-        "2026-52": 111
+        "2026-52": 153
       },
       "weeks_active": 22,
-      "avg_per_week": 221.6,
+      "avg_per_week": 223.5,
       "best_week": {
         "label": "46",
         "points": 390
@@ -140,12 +140,12 @@
     },
     {
       "alias": "Konsultant",
-      "points": 4451,
-      "tasks": 339,
-      "paid_tasks": 336,
+      "points": 4486,
+      "tasks": 341,
+      "paid_tasks": 338,
       "sources": {
-        "LEO": 2701,
-        "OPS": 1750
+        "LEO": 2706,
+        "OPS": 1780
       },
       "by_week": {
         "2026-31": 165,
@@ -168,10 +168,10 @@
         "2026-49": 248,
         "2026-50": 220,
         "2026-51": 219,
-        "2026-52": 80
+        "2026-52": 115
       },
       "weeks_active": 21,
-      "avg_per_week": 212.0,
+      "avg_per_week": 213.6,
       "best_week": {
         "label": "42",
         "points": 345
@@ -179,11 +179,11 @@
     },
     {
       "alias": "TU Support",
-      "points": 4437,
-      "tasks": 457,
-      "paid_tasks": 455,
+      "points": 4467,
+      "tasks": 462,
+      "paid_tasks": 460,
       "sources": {
-        "LEO": 3277,
+        "LEO": 3307,
         "OPS": 1160
       },
       "by_week": {
@@ -206,10 +206,11 @@
         "2026-48": 367,
         "2026-49": 350,
         "2026-50": 166,
-        "2026-51": 293
+        "2026-51": 293,
+        "2026-52": 30
       },
-      "weeks_active": 20,
-      "avg_per_week": 221.8,
+      "weeks_active": 21,
+      "avg_per_week": 212.7,
       "best_week": {
         "label": "48",
         "points": 367
@@ -252,20 +253,20 @@
     },
     {
       "alias": "Сотрудник 9",
-      "points": 180,
-      "tasks": 13,
-      "paid_tasks": 12,
+      "points": 185,
+      "tasks": 14,
+      "paid_tasks": 13,
       "sources": {
-        "LEO": 180
+        "LEO": 185
       },
       "by_week": {
         "2026-49": 10,
         "2026-50": 90,
         "2026-51": 70,
-        "2026-52": 10
+        "2026-52": 15
       },
       "weeks_active": 4,
-      "avg_per_week": 45.0,
+      "avg_per_week": 46.2,
       "best_week": {
         "label": "50",
         "points": 90
@@ -567,24 +568,25 @@
     {
       "year": 2026,
       "week": 52,
-      "points": 391,
-      "tasks": 37,
+      "points": 518,
+      "tasks": 50,
       "by_alias": {
-        "Assistant": 111,
-        "Konsultant": 80,
-        "SPA Support": 190,
-        "Сотрудник 9": 10
+        "Assistant": 153,
+        "Konsultant": 115,
+        "SPA Support": 205,
+        "Сотрудник 9": 15,
+        "TU Support": 30
       }
     }
   ],
   "sources": {
     "LEO": {
-      "points": 13744,
-      "tasks": 1339
+      "points": 13789,
+      "tasks": 1347
     },
     "OPS": {
-      "points": 13940,
-      "tasks": 986
+      "points": 14022,
+      "tasks": 991
     }
   },
   "points_scale": {
@@ -593,13 +595,14 @@
     "2": 1,
     "3": 75,
     "4": 6,
-    "5": 929,
+    "5": 938,
     "6": 1,
     "7": 1,
     "8": 4,
     "9": 2,
-    "10": 553,
+    "10": 554,
     "11": 3,
+    "12": 1,
     "14": 1,
     "15": 27,
     "16": 2,
@@ -608,7 +611,7 @@
     "20": 355,
     "21": 2,
     "25": 1,
-    "30": 300,
+    "30": 302,
     "35": 1,
     "37": 1,
     "43": 1,
