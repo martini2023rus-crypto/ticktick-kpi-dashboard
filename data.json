@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T22:30:04Z",
-  "generated_day": "2026-12-31",
-  "source_rows": 2461,
+  "generated_at": "2027-01-01T22:30:06Z",
+  "generated_day": "2027-01-01",
+  "source_rows": 2462,
   "anonymised": true,
   "counted_since": {
     "year": 2026,
@@ -9,15 +9,15 @@
   },
   "period": {
     "from": "2026-07-27",
-    "to": "2026-12-31"
+    "to": "2027-01-01"
   },
   "totals": {
-    "points": 29268,
-    "tasks": 2461,
-    "paid_tasks": 2423,
+    "points": 29298,
+    "tasks": 2462,
+    "paid_tasks": 2424,
     "people": 7,
     "weeks": 23,
-    "avg_week": 1272.5
+    "avg_week": 1273.8
   },
   "people": [
     {
@@ -261,21 +261,21 @@
     },
     {
       "alias": "Сотрудник 9",
-      "points": 230,
-      "tasks": 18,
-      "paid_tasks": 17,
+      "points": 260,
+      "tasks": 19,
+      "paid_tasks": 18,
       "sources": {
-        "LEO": 230
+        "LEO": 260
       },
       "by_week": {
         "2026-49": 10,
         "2026-50": 90,
         "2026-51": 70,
         "2026-52": 50,
-        "2026-53": 10
+        "2026-53": 40
       },
       "weeks_active": 5,
-      "avg_per_week": 46.0,
+      "avg_per_week": 52.0,
       "best_week": {
         "label": "50",
         "points": 90
@@ -592,13 +592,13 @@
     {
       "year": 2026,
       "week": 53,
-      "points": 546,
-      "tasks": 41,
+      "points": 576,
+      "tasks": 42,
       "by_alias": {
         "Assistant": 81,
         "AI Support": 185,
         "TU Support": 55,
-        "Сотрудник 9": 10,
+        "Сотрудник 9": 40,
         "SPA Support": 125,
         "Konsultant": 70,
         "Coordinator + Support": 20
@@ -607,8 +607,8 @@
   ],
   "sources": {
     "LEO": {
-      "points": 14702,
-      "tasks": 1432
+      "points": 14732,
+      "tasks": 1433
     },
     "OPS": {
       "points": 14566,
@@ -637,7 +637,7 @@
     "20": 372,
     "21": 2,
     "25": 1,
-    "30": 315,
+    "30": 316,
     "35": 1,
     "37": 1,
     "43": 1,
